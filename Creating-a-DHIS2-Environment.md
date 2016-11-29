@@ -22,7 +22,7 @@ Run these commands:
 
 `docker-compose up`
 
-in a terminal. 
+in a terminal. If you want to run it in the background you can add the -d flag, and then check the logs with `docker logs dhis2-web` or `docker logs dhis2-database`.
 
 # Step 4: Hit the webapp
 http://127.0.0.1:8085
