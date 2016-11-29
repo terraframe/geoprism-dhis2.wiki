@@ -26,3 +26,5 @@ in a terminal.
 
 # Step 4: Hit the webapp
 http://127.0.0.1:8085
+
+and connect using username admin and password district
