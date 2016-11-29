@@ -17,5 +17,8 @@ The docker compose command we're going to run is going to spin up a new instance
 Run these commands:
 `git clone git://github.com/pgracio/dhis2-docker.git`
 `cd dhis2-docker`
-`docker-compose up -d`
+`docker-compose up`
 in a terminal. 
+
+# Step 4: Hit the webapp
+http://127.0.0.1:8085
