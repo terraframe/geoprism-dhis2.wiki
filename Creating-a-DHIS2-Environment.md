@@ -1,7 +1,9 @@
 This document will describe how to get DHIS2 running on your machine using docker. If you don't have docker, [follow these instructions](https://docs.docker.com/engine/installation/) and install it on your machine first.
 
 We're going to follow the instructions listed here:
+
 https://github.com/pgracio/dhis2-docker
+
 Although there are of course some gotchas which I'll explain.
 
 # Step 1: Install docker-compose
